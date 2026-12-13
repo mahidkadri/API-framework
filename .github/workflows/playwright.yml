@@ -7,6 +7,7 @@ on:
     branches: [ main, master ]
 jobs:
   test:
+    name: API Profile Test Execution
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
