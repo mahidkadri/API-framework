@@ -1,4 +1,5 @@
 name: Playwright Tests
+run-name: API Framework - Profile
 on:
   push:
     branches: [ main, master ]
