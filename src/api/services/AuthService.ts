@@ -18,8 +18,6 @@ export class AuthService extends ApiClient
       if (!body.accessToken) {
     throw new Error('Token not received');
       }
-  console.log('Access Token:', body.accessToken);
-  console.log('Refresh Token:', body.refreshToken);
   this.token = body.accessToken;
   return this.token!;
   }

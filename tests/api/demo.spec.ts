@@ -1,4 +1,4 @@
-import { test, expect } from '../../src/api/fixtures/api...';
+import { test, expect } from '../../src/api/fixtures/apiFixture';
 
 test('Validate user profile', { tag: '@smoke' }, async ({ userService }) => {
 

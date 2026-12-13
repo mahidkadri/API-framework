@@ -1,5 +1,4 @@
 import {test, expect} from '../../src/api/fixtures/apiFixture';
-import { UserService } from '../../src/api/services/UserService';
 
 test('Validate user profile', async ({userService}) =>
 {
